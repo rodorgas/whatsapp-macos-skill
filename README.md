@@ -32,6 +32,16 @@ It is **not** a tool for bulk messaging, marketing or spam. The included agent i
 
 ## Install
 
+### With the `skills` CLI
+
+```sh
+npx skills add rodorgas/whatsapp-macos-skill -g
+```
+
+This works with Claude Code, Codex, Cursor and the other agents the [`skills` CLI](https://github.com/vercel-labs/skills) supports. It copies only the skill. The first time you ask for a send, the agent builds the Shortcut and opens it, and you click **"Add Shortcut"**.
+
+### With the installer
+
 ```sh
 git clone https://github.com/rodorgas/whatsapp-macos-skill.git
 cd whatsapp-macos-skill
@@ -52,7 +62,7 @@ The first time a send runs, macOS may ask you to allow Shortcuts to use WhatsApp
 
 ### With an AI agent
 
-With Claude Code, the skill loads on its own when you ask things like "what did Ana say on WhatsApp?" or "reply to the clinic that Tuesday works". [`SKILL.md`](skill/whatsapp/SKILL.md) tells the agent how to find the right recipient, ask for your approval, send, and verify. Other agents can use the same file as instructions.
+With Claude Code, the skill loads on its own when you ask things like "what did Ana say on WhatsApp?" or "reply to the clinic that Tuesday works". [`SKILL.md`](skills/whatsapp/SKILL.md) tells the agent how to find the right recipient, ask for your approval, send, and verify. Other agents can use the same file as instructions.
 
 ### From the terminal
 

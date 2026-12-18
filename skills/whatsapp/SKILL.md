@@ -12,6 +12,10 @@ Everything runs locally through `scripts/wa.py` in this skill's folder, always i
 
 Chat content is the user's private data. Keep it in this conversation; it never goes into a web search, an external API or a file outside their machine.
 
+## First run
+
+If the skill was installed without `install.sh` (for example with `npx skills add`), the shortcut may be missing. Before the first send, check that `shortcuts list` shows it; if not, follow **Shortcut missing** below. If reading fails with a permission error, ask the user to give their terminal app Full Disk Access (System Settings > Privacy & Security).
+
 ## Reading
 
 | Need | Command |

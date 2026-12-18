@@ -26,7 +26,7 @@ if [ -e "$dest" ]; then
   case $answer in y|Y) rm -rf "$dest" ;; *) fail "aborted." ;; esac
 fi
 mkdir -p "$skills"
-cp -R "$here/skill/whatsapp" "$dest"
+cp -R "$here/skills/whatsapp" "$dest"
 find "$dest" -name __pycache__ -prune -exec rm -rf {} +
 echo "Skill installed in $dest"
 

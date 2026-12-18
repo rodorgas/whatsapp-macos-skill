@@ -32,6 +32,16 @@ Este projeto é para uma pessoa usando a própria conta:
 
 ## Instalação
 
+### Com o CLI `skills`
+
+```sh
+npx skills add rodorgas/whatsapp-macos-skill -g
+```
+
+Funciona com Claude Code, Codex, Cursor e os outros agentes que o [CLI `skills`](https://github.com/vercel-labs/skills) suporta. Ele copia só a skill. Na primeira vez que você pedir um envio, o agente gera o Atalho e o abre, e você clica em **"Adicionar Atalho"**.
+
+### Com o instalador
+
 ```sh
 git clone https://github.com/rodorgas/whatsapp-macos-skill.git
 cd whatsapp-macos-skill
@@ -52,7 +62,7 @@ No primeiro envio, o macOS pode pedir para o Atalhos usar o WhatsApp. Permita.
 
 ### Com um agente de IA
 
-No Claude Code, a skill entra sozinha quando você pede coisas como "o que a Ana falou no zap?" ou "responde para a clínica que terça dá". O [`SKILL.md`](skill/whatsapp/SKILL.md) ensina o agente a achar o destinatário certo, pedir sua aprovação, mandar e conferir. Outros agentes podem usar o mesmo arquivo como instrução.
+No Claude Code, a skill entra sozinha quando você pede coisas como "o que a Ana falou no zap?" ou "responde para a clínica que terça dá". O [`SKILL.md`](skills/whatsapp/SKILL.md) ensina o agente a achar o destinatário certo, pedir sua aprovação, mandar e conferir. Outros agentes podem usar o mesmo arquivo como instrução.
 
 ### Pelo terminal
 
