@@ -12,18 +12,6 @@ Leia e mande mensagens de WhatsApp pelo seu Mac, como você mesmo, pela linha de
 > **Não tem relação com o WhatsApp nem com a Meta. Use por sua conta e risco.**
 > Este projeto provavelmente contraria os [Termos de Serviço do WhatsApp](https://www.whatsapp.com/legal/terms-of-service), que proíbem acessar o serviço por meios automatizados ou não autorizados e fazer engenharia reversa dele. O WhatsApp também [diz que não permite](https://faq.whatsapp.com/361005896189245/) mensagens em massa ou automáticas, e pode banir contas que considere em violação. O software vem sem garantia nenhuma (veja a [LICENSE](LICENSE)). Você responde pelo uso que fizer dele e por cumprir a lei do lugar onde mora.
 
-## Por quê
-
-Muita gente precisa do WhatsApp para a vida comum: marcar consulta, falar com o locador, contestar uma multa. Às vezes é o único canal que a empresa oferece. Mesmo assim, o único jeito oficial de mandar mensagem por software é a plataforma do WhatsApp Business, feita para empresas e cobrada como tal.
-
-Este projeto é para uma pessoa usando a própria conta:
-
-- **Tecnologia assistiva.** Quem não consegue usar teclado ou tela sensível ao toque pode ditar para um assistente, revisar o texto e mandar.
-- **Assistente pessoal.** Um agente de IA rascunha respostas e acompanha uma clínica ou um robô de atendimento; você aprova cada mensagem antes de ela sair.
-- **Mãos ocupadas.** Você está no metrô ou cozinhando e quer mandar uma resposta ou um resumo de uma conversa.
-
-**Não** é ferramenta de disparo em massa, marketing ou spam. As instruções para o agente exigem sua aprovação antes de cada envio, e é assim que ele deve ser usado.
-
 ## Requisitos
 
 - macOS 12 ou mais novo (usa o comando `shortcuts`).
@@ -57,6 +45,18 @@ O instalador:
 3. Testa a leitura. O macOS pode perguntar se o seu terminal pode acessar dados de outros apps: permita. Se a leitura ainda falhar, dê Acesso Total ao Disco para o app de terminal (Ajustes do Sistema > Privacidade e Segurança).
 
 No primeiro envio, o macOS pode pedir para o Atalhos usar o WhatsApp. Permita.
+
+## Por quê
+
+Muita gente precisa do WhatsApp para a vida comum: marcar consulta, falar com o locador, contestar uma multa. Às vezes é o único canal que a empresa oferece. Mesmo assim, o único jeito oficial de mandar mensagem por software é a plataforma do WhatsApp Business, feita para empresas e cobrada como tal.
+
+Este projeto é para uma pessoa usando a própria conta:
+
+- **Tecnologia assistiva.** Quem não consegue usar teclado ou tela sensível ao toque pode ditar para um assistente, revisar o texto e mandar.
+- **Assistente pessoal.** Um agente de IA rascunha respostas e acompanha uma clínica ou um robô de atendimento; você aprova cada mensagem antes de ela sair.
+- **Mãos ocupadas.** Você está no metrô ou cozinhando e quer mandar uma resposta ou um resumo de uma conversa.
+
+**Não** é ferramenta de disparo em massa, marketing ou spam. As instruções para o agente exigem sua aprovação antes de cada envio, e é assim que ele deve ser usado.
 
 ## Uso
 

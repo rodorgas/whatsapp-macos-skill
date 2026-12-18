@@ -12,18 +12,6 @@ Read and send WhatsApp messages from your Mac, as yourself, from the command lin
 > **Not affiliated with WhatsApp or Meta. Use at your own risk.**
 > This project probably conflicts with [WhatsApp's Terms of Service](https://www.whatsapp.com/legal/terms-of-service), which forbid accessing the service through automated or unauthorized means and reverse engineering it, and WhatsApp [says it does not allow](https://faq.whatsapp.com/361005896189245/) bulk or automated messaging. WhatsApp can ban accounts it considers in breach. The software comes with no warranty (see [LICENSE](LICENSE)). You are responsible for how you use it and for following the law where you live.
 
-## Why
-
-Many people need WhatsApp for ordinary life: booking a doctor, talking to a landlord, disputing a fine. In some places it is the only channel a company offers. Yet the only official way to message from software is the WhatsApp Business Platform, built and priced for companies.
-
-This project is for a person using their own account:
-
-- **Assistive technology.** Someone who cannot use a keyboard or touchscreen can dictate to an assistant, review the text, and have it sent.
-- **A personal assistant.** An AI agent drafts replies and follows up with a clinic or a support bot; you approve each message before it goes out.
-- **Hands busy.** You are on the subway or cooking, and want an answer sent or a chat summarized.
-
-It is **not** a tool for bulk messaging, marketing or spam. The included agent instructions require your approval before each send, and that is the intended way to use it.
-
 ## Requirements
 
 - macOS 12 or later (it relies on the `shortcuts` command).
@@ -57,6 +45,18 @@ The installer:
 3. Tests read access. macOS may ask whether your terminal may access data from other apps: allow it. If reading still fails, give your terminal app Full Disk Access (System Settings > Privacy & Security).
 
 The first time a send runs, macOS may ask you to allow Shortcuts to use WhatsApp. Allow it.
+
+## Why
+
+Many people need WhatsApp for ordinary life: booking a doctor, talking to a landlord, disputing a fine. In some places it is the only channel a company offers. Yet the only official way to message from software is the WhatsApp Business Platform, built and priced for companies.
+
+This project is for a person using their own account:
+
+- **Assistive technology.** Someone who cannot use a keyboard or touchscreen can dictate to an assistant, review the text, and have it sent.
+- **A personal assistant.** An AI agent drafts replies and follows up with a clinic or a support bot; you approve each message before it goes out.
+- **Hands busy.** You are on the subway or cooking, and want an answer sent or a chat summarized.
+
+It is **not** a tool for bulk messaging, marketing or spam. The included agent instructions require your approval before each send, and that is the intended way to use it.
 
 ## Use
 
